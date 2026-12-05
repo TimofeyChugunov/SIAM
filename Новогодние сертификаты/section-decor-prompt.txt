@@ -1,0 +1,6 @@
+Хвойный декор для светлых секций лендинга, 04.12.2026
+Инструмент: встроенный ImageGen. Прозрачный фон.
+Сохранённый файл: assets/newyear-sprig.png
+
+Финальный промпт:
+Use case: ads-marketing. Asset type: transparent decorative botanical cutout for a premium Russian New Year spa landing page. One airy natural fir branch arrangement extending from the upper RIGHT corner toward lower left, with slender realistic dark evergreen needles, a narrow curling champagne gold satin ribbon and just two small hanging ornaments, one matte deep burgundy and one softly brushed antique gold. Refined quiet festive feel, warm product photography, delicate details, subdued colors matching burgundy #701814, cream #faf2e8 and antique gold #c89245. Asymmetric horizontal composition, width about twice height, foliage concentrated upper right and tapering off toward left. Fully transparent background and transparent negative space between needles. No text, logo, border, vignette, extra objects, fairy light glow or large opaque shadows. This is a small accent for cream web page sections, not a hero banner.

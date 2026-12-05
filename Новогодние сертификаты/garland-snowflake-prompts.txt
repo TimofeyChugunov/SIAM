@@ -1,0 +1,10 @@
+Дополнительный новогодний декор, 04.12.2026
+Инструмент: встроенный ImageGen. Прозрачный фон.
+
+Гирлянда: assets/newyear-garland.png
+Финальный промпт:
+Use case: ads-marketing. Asset type: transparent horizontal string-light divider for a premium spa New Year website. A single continuous very fine antique gold wire with one shallow natural hanging curve, running from the left edge to the right edge at matching height. Twelve small warm white / champagne LED bulbs spaced evenly along it, short dangling stems, subtle warm halo only tightly around each bulb. Airy elegant sparse design, realistic delicate miniature fairy lights. Wide horizontal canvas 3:1; string occupies a thin central horizontal strip, lots of transparent space above and below. Truly transparent background. No fir branches, no baubles, no text, no large flares, no star shapes, no multiple rows. The lights should be visible over warm cream backgrounds but restrained. Repeating ends visually match for a continuous website divider.
+
+Снежинка: assets/newyear-snowflake.png
+Финальный промпт:
+Use case: ads-marketing. Asset type: one isolated decorative snowflake for a premium New Year website. A single elegant six-armed snowflake made of fine satin antique champagne gold metal, symmetrical intricate but legible branching, delicate narrow strokes, refined minimal luxury ornament. Centered with generous transparent padding, front facing, no perspective, no hanging string. Subtle natural material shading, no cast shadow, no glow, no text, no other objects. Fully transparent background and transparent openings. Designed to remain legible as a small 28 to 40 pixel decorative accent on ivory cream or dark burgundy.

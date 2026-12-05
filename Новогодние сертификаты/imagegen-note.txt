@@ -1,0 +1,9 @@
+Новогодняя обложка СИАМ, 04.12.2026
+Инструмент: встроенный ImageGen (не CLI).
+Сохранённый файл: assets/hero-newyear.png
+Исходное изображение: assets/hero.webp
+Использование: первый экран, карточки сертификатов, финальный блок.
+
+Финальный промпт:
+(Обложка; промпт для нового декора — в section-decor-prompt.txt.)
+Use case: lighting-weather. Edit target: supplied SIAM spa gift-certificate hero photograph. Add elegant New Year holiday atmosphere to this existing image. Preserve the burgundy envelope, exact gold Cyrillic СИАМ logo and emblem, gold satin ribbon, Thai wooden interior, lantern and white frangipani flower. Add lush natural evergreen branches framing the upper edge and right edge, warm tiny golden fairy lights, a few tasteful burgundy and gold glass ornaments near the lower right gift tray. Realistic luxury product photography, warm intimate spa mood, rich burgundy and antique gold with deep evergreen. Keep the gift envelope on the right, and left 50 percent mostly clean dark brown negative space for website text; only a thin festive branch/light detail along the top left border. Wide landscape 1910:823 composition. Do not add any text, lettering, snow overlay, graphic icons or watermarks. Preserve readable original logo and the product proportions.
