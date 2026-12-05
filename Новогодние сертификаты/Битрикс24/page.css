@@ -1,0 +1,1261 @@
+/* БИТРИКС24 — НАЧАЛО. Вставить весь файл в «Пользовательский CSS» страницы. */
+/* Philosopher, лицензия SIL Open Font License 1.1. См. OFL.txt. */
+@font-face {
+  font-family: "SIAM New Year Philosopher";
+  src: url("https://fonts.gstatic.com/s/philosopher/v21/vEFV2_5QCwIS4_Dhez5jcWBqT00k0w.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+@font-face {
+  font-family: "SIAM New Year Philosopher";
+  src: url("https://fonts.gstatic.com/s/philosopher/v21/vEFV2_5QCwIS4_Dhez5jcWBuT00.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+2000-206F,U+2212;
+}
+@font-face {
+  font-family: "SIAM New Year Philosopher";
+  src: url("https://fonts.gstatic.com/s/philosopher/v21/vEFV2_5QCwIS4_Dhez5jcWBgT00k0w.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+20BD;
+}
+@font-face {
+  font-family: "SIAM New Year Philosopher";
+  src: url("https://fonts.gstatic.com/s/philosopher/v21/vEFI2_5QCwIS4_Dhez5jcWjValgf8tenXg.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+@font-face {
+  font-family: "SIAM New Year Philosopher";
+  src: url("https://fonts.gstatic.com/s/philosopher/v21/vEFI2_5QCwIS4_Dhez5jcWjValgb8tc.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF,U+2000-206F,U+2212;
+}
+@font-face {
+  font-family: "SIAM New Year Philosopher";
+  src: url("https://fonts.gstatic.com/s/philosopher/v21/vEFI2_5QCwIS4_Dhez5jcWjValgV8tenXg.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+20BD;
+}
+.siam-newyear {
+  --ink: #381a12;
+  --wine: #701814;
+  --gold: #c89245;
+  --cream: #faf2e8;
+  --tan: #efe4d6;
+  --paper: #fffaf4;
+}
+.siam-newyear * {
+  box-sizing: border-box;
+}
+.siam-newyear {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  font:
+    18px/1.5 "SIAM New Year Philosopher",
+    Georgia,
+    serif;
+}
+.siam-newyear h1,
+.siam-newyear h2,
+.siam-newyear h3,
+.siam-newyear p {
+  margin: 0;
+}
+.siam-newyear a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+.siam-newyear button,
+.siam-newyear a,
+.siam-newyear summary {
+  -webkit-tap-highlight-color: transparent;
+}
+.siam-newyear a:focus-visible,
+.siam-newyear summary:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 5px;
+}
+.siam-newyear .wrap {
+  width: min(1120px, calc(100% - 64px));
+  margin: auto;
+}
+.siam-newyear .hero {
+  background: #281206;
+  color: #fff7ec;
+  padding: 68px 0 78px;
+}
+.siam-newyear .hero-copy {
+  max-width: 550px;
+}
+.siam-newyear .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 15px;
+}
+.siam-newyear .hero .eyebrow {
+  color: #f3cf92;
+  font-size: 19.5px;
+}
+.siam-newyear .hero h1 {
+  font-size: clamp(42px, 4.4vw, 62px);
+  line-height: 1.05;
+  font-weight: 400;
+  margin: 24px 0;
+}
+.siam-newyear .hero h1 em {
+  font-style: normal;
+  color: #f1c782;
+}
+.siam-newyear .hero p.lead {
+  font-size: 22px;
+  max-width: 475px;
+  line-height: 1.4;
+}
+.siam-newyear .hero .actions {
+  margin-top: 30px;
+}
+.siam-newyear .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 13px 25px;
+  border: 1px solid #e8bf79;
+  border-radius: 12px;
+  text-align: center;
+  text-decoration: none;
+  background: #efca8a;
+  color: #30190d;
+  font:
+    700 18px/1.25 "SIAM New Year Philosopher",
+    Georgia,
+    serif;
+  transition: background 0.15s;
+}
+.siam-newyear .button:hover {
+  background: #f8dfb0;
+}
+.siam-newyear .button.wine {
+  background: var(--wine);
+  color: #fff8ee;
+  border-color: var(--wine);
+}
+.siam-newyear .button.wine:hover {
+  background: #8c2922;
+}
+.siam-newyear .hero-note {
+  margin-top: 14px;
+  font-size: 15px;
+  color: #eddbc6;
+}
+.siam-newyear .section {
+  padding: 68px 0;
+}
+.siam-newyear h2 {
+  font-size: 42px;
+  line-height: 1.14;
+  font-weight: 400;
+}
+.siam-newyear .rule {
+  width: 80px;
+  border: 0;
+  border-top: 3px solid var(--gold);
+  margin: 19px 0 25px;
+}
+.siam-newyear .center {
+  text-align: center;
+}
+.siam-newyear .center .rule {
+  margin-inline: auto;
+}
+.siam-newyear .section-intro {
+  font-size: 21px;
+  max-width: 710px;
+  margin: 17px auto 0;
+}
+.siam-newyear .benefit-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 52px;
+  align-items: center;
+}
+.siam-newyear .benefit-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  justify-self: center;
+  object-position: center;
+  border-radius: 20px;
+}
+.siam-newyear .benefit-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px 28px;
+}
+.siam-newyear .benefit-list h3 {
+  font-size: 23px;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+.siam-newyear .benefit-list p {
+  font-size: 18px;
+  line-height: 1.4;
+}
+.siam-newyear .benefit-list article {
+  border-top: 1px solid #c8924560;
+  padding-top: 16px;
+}
+.siam-newyear .amounts {
+  background: var(--tan);
+}
+.siam-newyear .gift-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 34px;
+}
+.siam-newyear .gift-card {
+  background: var(--paper);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.siam-newyear .gift-top {
+  display: grid;
+  grid-template-columns: 1fr 145px;
+  gap: 8px;
+  align-items: center;
+  padding: 26px 28px 20px;
+}
+.siam-newyear .gift-top img {
+  width: 145px;
+  height: 124px;
+  object-fit: cover;
+  object-position: 83% center;
+  border-radius: 12px;
+}
+.siam-newyear .gift-top .label {
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.siam-newyear .gift-top h3 {
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 6px 0;
+}
+.siam-newyear .gift-top p {
+  font-size: 18px;
+  line-height: 1.3;
+}
+.siam-newyear .gift-body {
+  padding: 0 28px 27px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.siam-newyear .examples-label {
+  font-size: 16px;
+  border-top: 1px solid #dcc9b4;
+  padding-top: 18px;
+  margin-bottom: 4px;
+}
+.siam-newyear .programs {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+.siam-newyear .programs li {
+  border-bottom: 1px solid #e9dccd;
+  padding: 13px 0;
+}
+.siam-newyear .programs a {
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+}
+.siam-newyear .program-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 16px;
+  margin-top: 3px;
+}
+.siam-newyear .gift-body .button {
+  width: 100%;
+  margin-top: auto;
+}
+.siam-newyear .small {
+  font-size: 15px;
+  line-height: 1.45;
+}
+.siam-newyear .gift-footnote {
+  max-width: 790px;
+  text-align: center;
+  margin: 25px auto 0;
+}
+.siam-newyear .all-amounts {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 19px;
+  font-weight: 700;
+}
+.siam-newyear .how {
+  background: #fff9f1;
+}
+.siam-newyear .steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+  list-style: none;
+  padding: 0;
+  counter-reset: steps;
+}
+.siam-newyear .steps li {
+  background: var(--wine);
+  color: #fff8ee;
+  border-radius: 20px;
+  padding: 28px;
+  counter-increment: steps;
+}
+.siam-newyear .steps li:before {
+  content: counter(steps);
+  display: block;
+  font-size: 38px;
+  line-height: 1;
+  color: #efca8a;
+  margin-bottom: 18px;
+}
+.siam-newyear .steps h3 {
+  font-size: 24px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+.siam-newyear .steps p {
+  font-size: 18px;
+}
+.siam-newyear .final {
+  background: var(--wine);
+  color: #fff8ee;
+  padding: 64px 0;
+}
+.siam-newyear .final .wrap {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 45px;
+  align-items: center;
+}
+.siam-newyear .final h2 {
+  max-width: 660px;
+}
+.siam-newyear .final p {
+  margin-top: 16px;
+  font-size: 21px;
+}
+@media (max-width: 900px) {
+  .siam-newyear .hero-copy {
+    max-width: 51%;
+  }
+  .siam-newyear .hero h1 {
+    font-size: 46px;
+  }
+  .siam-newyear .hero p.lead {
+    font-size: 20px;
+  }
+  .siam-newyear .benefit-layout {
+    gap: 28px;
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+  .siam-newyear .benefit-list {
+    gap: 20px;
+  }
+  .siam-newyear .gift-top {
+    grid-template-columns: 1fr 110px;
+    padding: 22px;
+  }
+  .siam-newyear .gift-top img {
+    width: 110px;
+    height: 115px;
+  }
+  .siam-newyear .gift-top h3 {
+    font-size: 39px;
+  }
+  .siam-newyear .gift-body {
+    padding: 0 22px 24px;
+  }
+  .siam-newyear .steps {
+    gap: 14px;
+  }
+  .siam-newyear .steps li {
+    padding: 22px;
+  }
+  .siam-newyear .final .wrap {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .siam-newyear .final .button {
+    justify-self: start;
+  }
+}
+@media (max-width: 650px) {
+  .siam-newyear .wrap {
+    width: calc(100% - 36px);
+  }
+  .siam-newyear .hero {
+    padding: 34px 0 290px;
+    background-size: auto 100%;
+    background-position: 66% center;
+    position: relative;
+  }
+  .siam-newyear .hero:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #28120666;
+    pointer-events: none;
+  }
+  .siam-newyear .hero-copy {
+    position: relative;
+    max-width: 100%;
+    background: #281206d9;
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .siam-newyear .hero .eyebrow {
+    font-size: 15.6px;
+    letter-spacing: 0.1em;
+  }
+  .siam-newyear .hero h1 {
+    font-size: 39px;
+    margin: 20px 0;
+  }
+  .siam-newyear .hero p.lead {
+    font-size: 19px;
+  }
+  .siam-newyear .hero .actions {
+    margin-top: 24px;
+  }
+  .siam-newyear .hero .button {
+    width: 100%;
+  }
+  .siam-newyear .hero-note {
+    font-size: 14px;
+  }
+  .siam-newyear .section {
+    padding: 42px 0;
+  }
+  .siam-newyear h2 {
+    font-size: 33px;
+  }
+  .siam-newyear .section-intro {
+    font-size: 19px;
+  }
+  .siam-newyear .benefit-layout {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .siam-newyear .benefit-photo {
+    order: 2;
+  }
+  .siam-newyear .benefit-list {
+    gap: 24px 18px;
+  }
+  .siam-newyear .benefit-list h3 {
+    font-size: 21px;
+  }
+  .siam-newyear .benefit-list p {
+    font-size: 17px;
+  }
+  .siam-newyear .gift-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 28px;
+  }
+  .siam-newyear .gift-top {
+    grid-template-columns: 1fr 116px;
+    padding: 24px 22px 18px;
+  }
+  .siam-newyear .gift-top img {
+    width: 116px;
+    height: 118px;
+  }
+  .siam-newyear .gift-top h3 {
+    font-size: 42px;
+  }
+  .siam-newyear .gift-body {
+    padding: 0 22px 24px;
+  }
+  .siam-newyear .gift-top .label {
+    font-size: 12px;
+  }
+  .siam-newyear .programs a {
+    font-size: 20px;
+  }
+  .siam-newyear .program-meta {
+    font-size: 16px;
+  }
+  .siam-newyear .gift-footnote {
+    text-align: left;
+  }
+  .siam-newyear .steps {
+    grid-template-columns: 1fr;
+  }
+  .siam-newyear .steps li {
+    padding: 25px;
+  }
+  .siam-newyear .steps li:before {
+    font-size: 30px;
+    margin-bottom: 12px;
+  }
+  .siam-newyear .final {
+    padding: 43px 0;
+  }
+  .siam-newyear .final .button {
+    width: 100%;
+    justify-self: stretch;
+  }
+  .siam-newyear .final p {
+    font-size: 19px;
+  }
+}
+@media (max-width: 360px) {
+  .siam-newyear .hero-copy {
+    padding: 17px;
+  }
+  .siam-newyear .hero h1 {
+    font-size: 34px;
+  }
+  .siam-newyear .gift-top {
+    grid-template-columns: 1fr 90px;
+  }
+  .siam-newyear .gift-top img {
+    width: 90px;
+    height: 110px;
+  }
+  .siam-newyear .gift-top h3 {
+    font-size: 38px;
+  }
+  .siam-newyear .benefit-list {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .siam-newyear * {
+    transition: none !important;
+  }
+}
+@media print {
+  .siam-newyear {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .siam-newyear .gift-card,
+  .siam-newyear .steps li,
+  .siam-newyear details {
+    break-inside: avoid;
+  }
+  .siam-newyear .section {
+    padding: 32px 0;
+  }
+}
+.siam-newyear .hero {
+  position: relative;
+  isolation: isolate;
+  background: #281206;
+}
+.siam-newyear .hero:before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 27%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      #281206 0%,
+      #281206eb 16%,
+      #281206b8 33%,
+      #28120622 54%,
+      transparent 66%
+    );
+}
+.siam-newyear .final {
+  background:
+    linear-gradient(90deg, #460d0b 42%, #460d0be8 60%, #460d0b73 82%, #460d0b33),
+    url("https://cdn-ru.bitrix24.ru/b3185037/landing/6f5/6f59e38bdf9336c92a28d640f7170975/foto_finalnogo_bloka_1x.png") right center / auto 100% no-repeat #460d0b;
+  border-top: 1px solid #c89245;
+}
+@media (max-width: 650px) {
+  .siam-newyear .hero {
+    padding-bottom: 300px;
+  }
+  .siam-newyear .hero:before {
+    inset: auto 0 0;
+    height: 320px;
+    background:
+      linear-gradient(to bottom, #281206, transparent 30%);
+  }
+  .siam-newyear .hero-copy {
+    background: transparent;
+    z-index: 1;
+  }
+}
+.siam-newyear {
+  --evergreen: #284637;
+  --soft-gold: #d9bd87;
+}
+.siam-newyear .section {
+  position: relative;
+  isolation: isolate;
+  padding-top: 92px;
+}
+.siam-newyear .section:before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  width: 210px;
+  height: 105px;
+  background: url("https://cdn-ru.bitrix24.ru/b3185037/landing/d77/d77c72f7bbcf8a011a65d2cea20aec38/elovaya_vetka_1x.png") right top/contain no-repeat;
+  opacity: 0.8;
+}
+.siam-newyear #siam-newyear-benefits:before {
+  width: 190px;
+  height: 95px;
+}
+.siam-newyear .section-kicker {
+  color: #785529;
+  font-size: 14px;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.siam-newyear .rule {
+  width: 90px;
+  border-top-width: 1px;
+  position: relative;
+}
+.siam-newyear .rule:after {
+  content: "";
+  position: absolute;
+  left: 34px;
+  top: -3px;
+  width: 22px;
+  border-top: 5px solid var(--gold);
+  border-radius: 3px;
+}
+.siam-newyear .center .rule {
+  width: 90px;
+}
+.siam-newyear .benefit-photo {
+  border: 1px solid var(--soft-gold);
+  box-shadow:
+    0 0 0 7px #fffaf4,
+    0 0 0 8px #d9bd8759;
+}
+.siam-newyear .benefit-list article {
+  border-color: #c892457d;
+}
+.siam-newyear .benefit-list h3 {
+  color: var(--evergreen);
+}
+.siam-newyear .amounts {
+  background: linear-gradient(135deg, #f3eadc, #ece3d3);
+  border-block: 1px solid #d9bd8766;
+}
+.siam-newyear .amounts .eyebrow {
+  color: #785529;
+}
+.siam-newyear .gift-card {
+  border: 1px solid #d9bd87;
+  box-shadow: 0 7px 22px #60351a08;
+}
+.siam-newyear .gift-top {
+  background: linear-gradient(135deg, #f5ead6, #fffaf4 75%);
+  border-top: 3px solid #c39b57;
+}
+.siam-newyear .gift-top .label {
+  color: #785529;
+}
+.siam-newyear .gift-top img {
+  outline: 1px solid #c8924560;
+  outline-offset: 3px;
+}
+.siam-newyear .button {
+  box-shadow: 0 3px 0 #28120618;
+}
+.siam-newyear .button.wine {
+  border-color: #c39b57;
+}
+.siam-newyear .how {
+  background: #fffaf4;
+}
+.siam-newyear .steps li {
+  border: 1px solid #c39b57;
+  background: linear-gradient(135deg, #78221b, #601713);
+  box-shadow: inset 0 0 0 5px #ffffff04;
+}
+.siam-newyear .steps li:nth-child(2) {
+  background: linear-gradient(135deg, #34533e, #233d30);
+}
+.siam-newyear .steps li:before {
+  font-size: 28px;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #c8a265;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+.siam-newyear .final {
+  border-block: 1px solid #c39b57;
+}
+@media (max-width: 900px) {
+  .siam-newyear .section:before {
+    width: 180px;
+    height: 90px;
+  }
+}
+@media (max-width: 650px) {
+  .siam-newyear .section {
+    padding-top: 84px;
+  }
+  .siam-newyear .section:before,
+  .siam-newyear #siam-newyear-benefits:before {
+    width: 150px;
+    height: 75px;
+    opacity: 0.75;
+  }
+  .siam-newyear .section-kicker {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+  }
+  .siam-newyear .benefit-photo {
+    width: calc(100% - 14px);
+    margin-inline: auto;
+  }
+  .siam-newyear .steps li:before {
+    width: 42px;
+    height: 42px;
+    font-size: 25px;
+    margin-bottom: 16px;
+  }
+  .siam-newyear .gift-top {
+    border-top-width: 2px;
+  }
+}
+.siam-newyear .section,
+.siam-newyear .final {
+  position: relative;
+  isolation: isolate;
+  padding-top: 124px;
+}
+.siam-newyear > section > .wrap {
+  position: relative;
+}
+.siam-newyear .section:before,
+.siam-newyear .final:before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  top: 20px;
+  width: 210px;
+  height: 105px;
+  background: url("https://cdn-ru.bitrix24.ru/b3185037/landing/d77/d77c72f7bbcf8a011a65d2cea20aec38/elovaya_vetka_1x.png") right top/contain no-repeat;
+  opacity: 0.8;
+}
+.siam-newyear #siam-newyear-benefits:before,
+.siam-newyear #siam-newyear-how:before,
+.siam-newyear .final:before {
+  left: 0;
+  right: auto;
+  transform: scaleX(-1);
+}
+.siam-newyear #siam-newyear-certificates:before {
+  left: auto;
+  right: 0;
+  transform: none;
+}
+.siam-newyear .section:after,
+.siam-newyear .final:after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 65px;
+  background: url("https://cdn-ru.bitrix24.ru/b3185037/landing/01a/01aed47d67d39a8106e707583af12669/novogodnyaya_girlyanda_1x.png") center -92px/720px 240px repeat-x;
+  opacity: 0.9;
+}
+.siam-newyear .seasonal-snow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.siam-newyear .seasonal-snow:before,
+.siam-newyear .seasonal-snow:after {
+  content: "";
+  position: absolute;
+  width: 54px;
+  aspect-ratio: 3 / 2;
+  background: url("https://cdn-ru.bitrix24.ru/b3185037/landing/a89/a89d727f79a732bbea65e7da8eb59035/zolotaya_snezhinka_1x.png") center/contain no-repeat;
+  opacity: 0.65;
+}
+.siam-newyear .seasonal-snow:before {
+  right: 28px;
+  top: -46px;
+  transform: rotate(12deg);
+}
+.siam-newyear .seasonal-snow:after {
+  left: 32%;
+  bottom: -38px;
+  width: 38px;
+  transform: rotate(-15deg);
+  opacity: 0.5;
+}
+.siam-newyear .hero .seasonal-snow:before {
+  left: 49%;
+  right: auto;
+  top: 28px;
+  opacity: 0.85;
+}
+.siam-newyear .hero .seasonal-snow:after,
+.siam-newyear .how .seasonal-snow:after,
+.siam-newyear .final .seasonal-snow:after {
+  display: none;
+}
+.siam-newyear #siam-newyear-benefits .seasonal-snow:before {
+  left: 47%;
+  right: auto;
+}
+.siam-newyear #siam-newyear-benefits .seasonal-snow:after {
+  left: 41%;
+  bottom: -30px;
+}
+.siam-newyear .final .seasonal-snow:before {
+  left: 55%;
+  right: auto;
+  opacity: 0.85;
+}
+@media (max-width: 900px) {
+  .siam-newyear .section:before,
+  .siam-newyear .final:before {
+    width: 180px;
+    height: 90px;
+  }
+}
+@media (max-width: 650px) {
+  .siam-newyear .section,
+  .siam-newyear .final {
+    padding-top: 112px;
+  }
+  .siam-newyear .section:before,
+  .siam-newyear #siam-newyear-benefits:before,
+  .siam-newyear .final:before {
+    width: 150px;
+    height: 75px;
+    top: 24px;
+  }
+  .siam-newyear .section:after,
+  .siam-newyear .final:after {
+    height: 55px;
+    background-size: 540px 180px;
+    background-position: center -67px;
+  }
+  .siam-newyear .seasonal-snow:before {
+    width: 42px;
+    top: -39px;
+    right: 8px;
+  }
+  .siam-newyear .seasonal-snow:after {
+    width: 32px;
+    bottom: -29px;
+    left: auto;
+    right: 8px;
+  }
+  .siam-newyear #siam-newyear-benefits .seasonal-snow:before {
+    left: auto;
+    right: 12px;
+  }
+  .siam-newyear #siam-newyear-benefits .seasonal-snow:after {
+    left: 10px;
+    bottom: -32px;
+  }
+  .siam-newyear .amounts .seasonal-snow:before {
+    left: 10px;
+    right: auto;
+  }
+  .siam-newyear .hero .seasonal-snow:before {
+    top: 0;
+    right: 8px;
+    left: auto;
+    opacity: 0.65;
+  }
+  .siam-newyear .final .seasonal-snow:before {
+    right: 10px;
+    left: auto;
+    top: -37px;
+  }
+}
+.siam-newyear .program-hint {
+  font-size: 16px;
+  margin-top: 12px;
+  color: #785529;
+}
+.siam-newyear .programs li {
+  padding: 0;
+}
+.siam-newyear .program-details summary {
+  position: relative;
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding: 15px 25px 15px 0;
+  min-height: 62px;
+}
+.siam-newyear .program-details summary::-webkit-details-marker {
+  display: none;
+}
+.siam-newyear .program-details summary:after {
+  content: "";
+  position: absolute;
+  right: 4px;
+  top: 24px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #98713d;
+  border-bottom: 2px solid #98713d;
+  transform: rotate(45deg);
+}
+.siam-newyear .program-details[open] summary:after {
+  transform: rotate(225deg);
+  top: 28px;
+}
+.siam-newyear .program-title {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.siam-newyear .program-details summary:hover .program-title {
+  color: var(--wine);
+}
+.siam-newyear .program-meta {
+  align-items: baseline;
+  line-height: 1.4;
+}
+.siam-newyear .program-meta > span:first-child {
+  min-width: 0;
+}
+.siam-newyear .program-meta > span:last-child {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.siam-newyear .program-description {
+  padding: 10px 8px 17px 0;
+  font-size: 17px;
+  line-height: 1.45;
+}
+.siam-newyear .program-description p {
+  margin-bottom: 10px;
+}
+.siam-newyear .program-description a {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--wine);
+}
+.siam-newyear .program-details[open] {
+  background: #f6ead72b;
+}
+.siam-newyear .purchase-note {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+  color: #785529;
+}
+.siam-newyear .gift-body .button {
+  display: block;
+}
+.siam-newyear .keep-amount {
+  white-space: nowrap;
+}
+.siam-newyear .final:before {
+  left: auto;
+  right: 0;
+  transform: none;
+}
+@media (min-width: 901px) {
+  .siam-newyear .final .wrap {
+    grid-template-columns: minmax(0, 660px);
+    gap: 24px;
+  }
+  .siam-newyear .final .button {
+    justify-self: start;
+  }
+}
+@media (max-width: 900px) {
+  .siam-newyear .final {
+    padding-bottom: 224px;
+    background:
+      linear-gradient(to bottom, #460d0b, transparent 34%) right bottom / 100% 200px no-repeat,
+      linear-gradient(90deg, #460d0b, #460d0b44 55%, #460d0b22) right bottom / min(100%, 464px) 200px no-repeat,
+      url("https://cdn-ru.bitrix24.ru/b3185037/landing/6f5/6f59e38bdf9336c92a28d640f7170975/foto_finalnogo_bloka_1x.png") right bottom / auto 200px no-repeat #460d0b;
+  }
+}
+@media (max-width: 650px) {
+  .siam-newyear .program-hint {
+    font-size: 15px;
+  }
+  .siam-newyear .program-description {
+    font-size: 16px;
+  }
+  .siam-newyear .program-details summary {
+    padding-right: 22px;
+  }
+  .siam-newyear .program-meta {
+    font-size: 15px;
+  }
+}
+.siam-newyear .gift-top {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: stretch;
+  gap: 22px;
+  padding: 0 0 22px;
+}
+.siam-newyear .gift-top > div {
+  padding-inline: 28px;
+}
+.siam-newyear .gift-top img.certificate-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  object-position: center;
+  background: #eee3d5;
+  border-radius: 0;
+  outline: none;
+}
+@media (max-width: 900px) {
+  .siam-newyear .gift-top > div {
+    padding-inline: 22px;
+  }
+}
+@media (max-width: 650px) {
+  .siam-newyear .gift-top {
+    gap: 18px;
+    padding-bottom: 20px;
+  }
+  .siam-newyear .gift-top > div {
+    padding-inline: 22px;
+  }
+}
+.siam-newyear .gift-top .online-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin: 12px 0 10px;
+  color: var(--evergreen);
+  font-size: 16px;
+}
+.siam-newyear .online-price strong {
+  font-size: 25px;
+  white-space: nowrap;
+  line-height: 1.15;
+}
+.siam-newyear .amounts {
+  --gift-snowflake: url("https://cdn-ru.bitrix24.ru/b3185037/landing/a89/a89d727f79a732bbea65e7da8eb59035/zolotaya_snezhinka_1x.png");
+}
+.siam-newyear .amounts .seasonal-snow::before {
+  width: 90px;
+  opacity: 0.82;
+  top: -65px;
+  right: 12%;
+}
+.siam-newyear .amounts .seasonal-snow::after {
+  width: 56px;
+  opacity: 0.76;
+  left: 23%;
+  bottom: -48px;
+}
+.siam-newyear .amounts .gift-grid {
+  position: relative;
+  background:
+    var(--gift-snowflake) calc(50% - 3px) 9% / 24px auto no-repeat,
+    var(--gift-snowflake) calc(50% + 3px) 16% / 16px auto no-repeat,
+    var(--gift-snowflake) calc(50% - 1px) 48% / 26px auto no-repeat,
+    var(--gift-snowflake) calc(50% + 2px) 86% / 19px auto no-repeat;
+}
+.siam-newyear .amounts .gift-grid::before,
+.siam-newyear .amounts .gift-grid::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  width: clamp(26px, calc((100vw - 1120px) / 2 - 14px), 132px);
+  opacity: 0.72;
+  pointer-events: none;
+}
+.siam-newyear .amounts .gift-grid::before {
+  right: calc(100% + 4px);
+  background:
+    var(--gift-snowflake) 17% 1.5% / min(93px, 100%) auto no-repeat,
+    var(--gift-snowflake) 92% 3.2% / min(31px, 66%) auto no-repeat,
+    var(--gift-snowflake) 73% 23% / min(49px, 82%) auto no-repeat,
+    var(--gift-snowflake) 16% 39% / min(37px, 75%) auto no-repeat,
+    var(--gift-snowflake) 66% 41% / min(75px, 94%) auto no-repeat,
+    var(--gift-snowflake) 8% 69% / min(32px, 60%) auto no-repeat,
+    var(--gift-snowflake) 71% 94% / min(61px, 82%) auto no-repeat;
+}
+.siam-newyear .amounts .gift-grid::after {
+  left: calc(100% + 4px);
+  background:
+    var(--gift-snowflake) 76% 7% / min(43px, 84%) auto no-repeat,
+    var(--gift-snowflake) 17% 18% / min(82px, 97%) auto no-repeat,
+    var(--gift-snowflake) 90% 20% / min(29px, 65%) auto no-repeat,
+    var(--gift-snowflake) 41% 47% / min(65px, 90%) auto no-repeat,
+    var(--gift-snowflake) 13% 64% / min(30px, 70%) auto no-repeat,
+    var(--gift-snowflake) 64% 77% / min(91px, 100%) auto no-repeat,
+    var(--gift-snowflake) 10% 79% / min(36px, 83%) auto no-repeat;
+}
+@media (max-width: 650px) {
+  .siam-newyear .amounts .gift-grid {
+    background: none;
+  }
+  .siam-newyear .amounts .gift-grid::before,
+  .siam-newyear .amounts .gift-grid::after {
+    width: 13px;
+  }
+  .siam-newyear .amounts .seasonal-snow::before {
+    width: 55px;
+    top: -50px;
+    right: auto;
+  }
+  .siam-newyear .amounts .seasonal-snow::after {
+    width: 33px;
+    left: auto;
+    right: 3px;
+    bottom: -34px;
+  }
+}
+.siam-newyear,
+.siam-newyear#siam-newyear,
+.siam-newyear#siam-newyear :is(h1, h2, h3, p, a, span, li, summary, button),
+.siam-newyear :is(h1, h2, h3, p, a, span, li, summary, button) {
+  font-family: "SIAM New Year Philosopher", Georgia, serif !important;
+}
+/* Bitrix templates can assign heading colors directly instead of inheriting them. */
+.siam-newyear .wrap h2,
+.siam-newyear .gift-top h3 {
+  color: #381a12 !important;
+}
+.siam-newyear .benefit-list h3 {
+  color: #284637 !important;
+}
+.siam-newyear .hero h1 {
+  color: #fff7ec !important;
+}
+.siam-newyear .hero h1 em {
+  color: #f1c782 !important;
+}
+.siam-newyear .steps h3,
+.siam-newyear .final h2 {
+  color: #fff8ee !important;
+}
+.siam-newyear #siam-newyear-certificates {
+  scroll-margin-top: 20px;
+}
+.siam-newyear .hero > .siam-hero-image {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 73%;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: 56% 40%;
+  z-index: -2;
+}
+@media (max-width: 650px) {
+  .siam-newyear .hero > .siam-hero-image {
+    inset: auto 0 0;
+    width: 100%;
+    height: 320px !important;
+    object-position: 62% center;
+  }
+}
+
+.siam-newyear {
+  overflow-anchor: none;
+}
+.siam-newyear .program-dropdown .program-switch {
+  display: block;
+  position: relative;
+  margin: 0;
+  color: inherit;
+  font-weight: 400;
+  cursor: pointer;
+}
+.siam-newyear .program-dropdown .program-summary {
+  display: block;
+  min-height: 62px;
+  padding: 15px 25px 15px 0;
+}
+.siam-newyear .program-switch .program-check {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  z-index: 1;
+  opacity: 0;
+  cursor: pointer;
+}
+.siam-newyear .program-check + .program-summary::after {
+  content: '';
+  position: absolute;
+  right: 4px;
+  top: 24px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #98713d;
+  border-bottom: 2px solid #98713d;
+  transform: rotate(45deg);
+}
+.siam-newyear .program-check:checked + .program-summary::after {
+  top: 28px;
+  transform: rotate(225deg);
+}
+.siam-newyear .program-check:focus-visible + .program-summary {
+  outline: 2px solid #98713d;
+  outline-offset: -2px;
+}
+.siam-newyear .program-dropdown:has(.program-check:not(:checked)) > .program-description {
+  display: none !important;
+}
+.siam-newyear .program-dropdown:has(.program-check:checked) {
+  background: #f6ead72b;
+}
+/* БИТРИКС24 — КОНЕЦ. */
