@@ -596,9 +596,16 @@
     );
 }
 .siam-newyear .final {
+  --final-snowflake: url("https://cdn-ru.bitrix24.ru/b3185037/landing/a89/a89d727f79a732bbea65e7da8eb59035/zolotaya_snezhinka_1x.png");
   background:
-    linear-gradient(90deg, #460d0b 42%, #460d0be8 60%, #460d0b73 82%, #460d0b33),
-    url("https://cdn-ru.bitrix24.ru/b3185037/landing/6f5/6f59e38bdf9336c92a28d640f7170975/foto_finalnogo_bloka_1x.png") right center / auto 100% no-repeat #460d0b;
+    var(--final-snowflake) 5% 34% / 34px auto no-repeat,
+    var(--final-snowflake) 95% 34% / 34px auto no-repeat,
+    var(--final-snowflake) 12% 72% / 23px auto no-repeat,
+    var(--final-snowflake) 88% 72% / 23px auto no-repeat,
+    var(--final-snowflake) 17% 18% / 18px auto no-repeat,
+    var(--final-snowflake) 83% 18% / 18px auto no-repeat,
+    var(--final-snowflake) 6% 89% / 15px auto no-repeat,
+    var(--final-snowflake) 94% 89% / 15px auto no-repeat #460d0b;
   border-top: 1px solid #c89245;
 }
 @media (max-width: 650px) {
@@ -856,8 +863,20 @@
   bottom: -30px;
 }
 .siam-newyear .final .seasonal-snow:before {
-  left: 55%;
+  left: 14%;
   right: auto;
+  top: 12px;
+  transform: rotate(12deg);
+  opacity: 0.85;
+}
+.siam-newyear .final .seasonal-snow:after {
+  display: block;
+  left: auto;
+  right: 14%;
+  top: 12px;
+  bottom: auto;
+  width: 54px;
+  transform: rotate(-12deg);
   opacity: 0.85;
 }
 @media (max-width: 900px) {
@@ -918,6 +937,13 @@
     right: 10px;
     left: auto;
     top: -37px;
+  }
+  .siam-newyear .final .seasonal-snow:after {
+    left: 10px;
+    right: auto;
+    top: -37px;
+    bottom: auto;
+    width: 42px;
   }
 }
 .siam-newyear .program-hint {
@@ -1007,6 +1033,31 @@
   right: 0;
   transform: none;
 }
+.siam-newyear .final-left-branch {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: 20px;
+  left: 0;
+  width: 210px;
+  height: 105px;
+  background: url("https://cdn-ru.bitrix24.ru/b3185037/landing/d77/d77c72f7bbcf8a011a65d2cea20aec38/elovaya_vetka_1x.png") right top / contain no-repeat;
+  transform: scaleX(-1);
+  opacity: 0.8;
+}
+@media (max-width: 900px) {
+  .siam-newyear .final-left-branch {
+    width: 180px;
+    height: 90px;
+  }
+}
+@media (max-width: 650px) {
+  .siam-newyear .final-left-branch {
+    top: 24px;
+    width: 150px;
+    height: 75px;
+  }
+}
 @media (min-width: 901px) {
   .siam-newyear .final .wrap {
     grid-template-columns: minmax(0, 660px);
@@ -1018,11 +1069,7 @@
 }
 @media (max-width: 900px) {
   .siam-newyear .final {
-    padding-bottom: 224px;
-    background:
-      linear-gradient(to bottom, #460d0b, transparent 34%) right bottom / 100% 200px no-repeat,
-      linear-gradient(90deg, #460d0b, #460d0b44 55%, #460d0b22) right bottom / min(100%, 464px) 200px no-repeat,
-      url("https://cdn-ru.bitrix24.ru/b3185037/landing/6f5/6f59e38bdf9336c92a28d640f7170975/foto_finalnogo_bloka_1x.png") right bottom / auto 200px no-repeat #460d0b;
+    padding-bottom: 64px;
   }
 }
 @media (max-width: 650px) {
