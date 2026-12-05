@@ -33,6 +33,12 @@ assert len(checks['viewports'][0]['buyLinks'])==10
 assert sum(e['event']=='gift_buy_click' for e in checks['viewports'][0]['buyLinks'])==9
 assert sum(e['event']=='gift_inquiry_click' for e in checks['viewports'][0]['buyLinks'])==1
 assert checks['viewports'][0]['fontLoaded']
+expected_prices=[None if c.get('online_price') is None else {
+ 'amount':c['online_price'],
+ 'discount':round((c['amount']-c['online_price'])*100/c['amount']),
+ 'buttonAmount':c['online_price'],
+} for c in content['cards']]
+assert all(v['onlinePrices']==expected_prices for v in checks['viewports'])
 expected_images=[c['image'] for c in content['cards']]
 assert all([i['src'] for i in v['images'] if i['src'].startswith('assets/certificate-')]==expected_images for v in checks['viewports'])
 assert all(c['image_nominal'] in (None,c['amount']) for c in content['cards'])
@@ -48,6 +54,7 @@ text='''Новогодние сертификаты СИАМ — макет и �
 Основа оформления — лендинг «Корпоративным клиентам» из рабочей папки. Номиналы: 3 500, 4 000, 5 000, 6 000, 7 000, 8 000, 9 000, 10 000, 15 000, 20 000 ₽. Программы и цены — по прайсу с 10.12.2026.
 Шапка, меню, подвал и самостоятельный блок вопросов удалены. Под каждой программой раскрывается краткое описание с отдельной ссылкой на полную страницу услуги. Всего 29 раскрывающихся строк; работают мышь, Enter и Space. Цели аналитики размечены, но счётчик не подключён.
 Для 3 500 ₽ страница товара не найдена в каталоге: кнопка «Уточнить сертификат» ведёт на телефон +7 (343) 385-01-85. При появлении товара заменить buy и action в content.json.
+Для девяти номиналов показаны цены онлайн со скидкой 7% по каталогу siam-shop.ru. Поле online_price в content.json задаёт цену онлайн, amount — полный номинал. При обновлении цены пересобрать макет.
 Это локальный макет для согласования. Перед публикацией подтвердить цены, условия сертификатов и возможность покупки номиналов; снять noindex, подключить аналитику и загрузить ресурсы в Битрикс24.
 '''
 (r/'Прочитать.txt').write_text(text,encoding='utf-8-sig')

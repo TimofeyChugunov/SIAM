@@ -138,3 +138,21 @@ main>section>.wrap{position:relative}
 .gift-top img.certificate-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;object-position:center;background:#eee3d5;border-radius:0;outline:none}
 @media(max-width:900px){.gift-top>div{padding-inline:22px}}
 @media(max-width:650px){.gift-top{gap:18px;padding-bottom:20px}.gift-top>div{padding-inline:22px}}
+
+.gift-top .online-price{
+ display:flex;
+ flex-wrap:wrap;
+ align-items:baseline;
+ gap:4px 10px;
+ margin:12px 0 10px;
+ color:var(--evergreen);
+ font-size:16px;
+}
+.online-price strong{font-size:25px;white-space:nowrap;line-height:1.15}
+.online-discount{
+ padding:2px 8px;
+ border-radius:999px;
+ background:#e4ecdf;
+ font-size:14px;
+ font-weight:700;
+}

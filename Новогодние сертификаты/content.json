@@ -30,6 +30,7 @@
     },
     {
       "amount": 4000,
+      "online_price": 3720,
       "copy": "Мягкая пауза для себя",
       "buy": "https://siam-shop.ru/catalog/podarochnye_sertifikaty_siam/sertifikaty_na_summu/podarochnyy_sertifikat_na_summu_4000/",
       "action": "buy",
@@ -63,6 +64,7 @@
     },
     {
       "amount": 5000,
+      "online_price": 4650,
       "copy": "Час отдыха и заботы",
       "buy": "https://siam-shop.ru/catalog/podarochnye_sertifikaty_siam/sertifikaty_na_summu/podarochnyy_sertifikat_na_summu_5000/",
       "action": "buy",
@@ -96,6 +98,7 @@
     },
     {
       "amount": 6000,
+      "online_price": 5580,
       "copy": "Больше времени для расслабления",
       "buy": "https://siam-shop.ru/catalog/podarochnye_sertifikaty_siam/sertifikaty_na_summu/podarochnyy_sertifikat_na_summu_6000/",
       "action": "buy",
@@ -129,6 +132,7 @@
     },
     {
       "amount": 7000,
+      "online_price": 6510,
       "copy": "Тепло тайских традиций",
       "buy": "https://siam-shop.ru/catalog/podarochnye_sertifikaty_siam/sertifikaty_na_summu/podarochnyy_sertifikat_na_summu_7000/",
       "action": "buy",
@@ -162,6 +166,7 @@
     },
     {
       "amount": 8000,
+      "online_price": 7440,
       "copy": "Два часа в атмосфере SPA",
       "buy": "https://siam-shop.ru/catalog/podarochnye_sertifikaty_siam/sertifikaty_na_summu/podarochnyy_sertifikat_na_summu_8000/",
       "action": "buy",
@@ -195,6 +200,7 @@
     },
     {
       "amount": 9000,
+      "online_price": 8370,
       "copy": "Ритуалы для тела и настроения",
       "buy": "https://siam-shop.ru/catalog/podarochnye_sertifikaty_siam/sertifikaty_na_summu/podarochnyy_sertifikat_na_summu_9000/",
       "action": "buy",
@@ -228,6 +234,7 @@
     },
     {
       "amount": 10000,
+      "online_price": 9300,
       "copy": "Погружение в атмосферу SPA",
       "buy": "https://siam-shop.ru/catalog/podarochnye_sertifikaty_siam/sertifikaty_na_summu/podarochnyy_sertifikat_na_summu_10000/",
       "action": "buy",
@@ -261,6 +268,7 @@
     },
     {
       "amount": 15000,
+      "online_price": 13950,
       "copy": "Отдых, который можно разделить",
       "buy": "https://siam-shop.ru/catalog/podarochnye_sertifikaty_siam/sertifikaty_na_summu/podarochnyy_sertifikat_na_summu15000/",
       "action": "buy",
@@ -294,6 +302,7 @@
     },
     {
       "amount": 20000,
+      "online_price": 18600,
       "copy": "Большой подарок с заботой",
       "buy": "https://siam-shop.ru/catalog/podarochnye_sertifikaty_siam/sertifikaty_na_summu/podarochnyy_sertifikat_na_summu20000/",
       "action": "buy",

@@ -27,10 +27,18 @@ card_html=''
 for c in cards:
     rows=''.join(f'<li><details class="program-details"><summary><span class="program-title">{esc(p[0])}</span><span class="program-meta"><span>{esc(p[1])}</span><span>{fmt(p[2])}</span></span></summary><div class="program-description"><p>{esc(p[4])}</p><a href="{esc(p[3])}" target="_blank" rel="noopener" data-event="gift_program_click" data-nominal="{c["amount"]}">Подробнее о программе</a></div></details></li>' for p in c['programs'])
     inquiry=c.get('action')=='inquiry'
-    label='Уточнить сертификат' if inquiry else 'Купить сертификат'
+    online_price=c.get('online_price')
     event='gift_inquiry_click' if inquiry else 'gift_buy_click'
     note='<p class="purchase-note">Уточните оформление этого номинала по телефону.</p>' if inquiry else ''
-    card_html+=f'''<article class="gift-card" id="gift-{c['amount']}"><div class="gift-top"><div><p class="label">Номинал сертификата</p><h3>{fmt(c['amount'])}</h3><p>{esc(c['copy'])}</p></div><img class="certificate-photo" src="{esc(c['image'])}" alt="{esc(c['image_alt'])}" loading="lazy" decoding="async"></div><div class="gift-body"><p class="examples-label">Например, одна из программ на выбор:</p><ul class="programs">{rows}</ul>{note}<a class="button wine" href="{esc(c['buy'])}" data-event="{event}" data-nominal="{c['amount']}">{label} на <span class="keep-amount">{fmt(c['amount'])}</span></a></div></article>'''
+    pricing=''
+    if online_price is not None:
+        discount=round((c['amount']-online_price)*100/c['amount'])
+        pricing=f'<p class="online-price"><span>Цена онлайн</span><strong>{fmt(online_price)}</strong><span class="online-discount" aria-label="Скидка {discount}%">−{discount}%</span></p>'
+        button=f'Купить онлайн за <span class="keep-amount">{fmt(online_price)}</span>'
+    else:
+        label='Уточнить сертификат' if inquiry else 'Купить сертификат'
+        button=f'{label} на <span class="keep-amount">{fmt(c["amount"])}</span>'
+    card_html+=f'''<article class="gift-card" id="gift-{c['amount']}"><div class="gift-top"><div><p class="label">Номинал сертификата</p><h3>{fmt(c['amount'])}</h3>{pricing}<p>{esc(c['copy'])}</p></div><img class="certificate-photo" src="{esc(c['image'])}" alt="{esc(c['image_alt'])}" loading="lazy" decoding="async"></div><div class="gift-body"><p class="examples-label">Например, одна из программ на выбор:</p><ul class="programs">{rows}</ul>{note}<a class="button wine" href="{esc(c['buy'])}" data-event="{event}" data-nominal="{c['amount']}">{button}</a></div></article>'''
 page=f'''<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Новогодние подарочные сертификаты СИАМ — макет</title><meta name="description" content="Подарите близкому отдых в СИАМ. Выберите номинал сертификата и познакомьтесь с примерами тайских практик и SPA-программ."><link rel="stylesheet" href="styles.css"></head><body>
 <a href="#main" class="skip">К содержанию</a>
@@ -78,6 +86,9 @@ table=doc.add_table(rows=1, cols=3);table.style='Light Shading Accent 1'
 for cell,t in zip(table.rows[0].cells,['Номинал','Подача','Программы на выбор']):cell.text=t
 for c in cards:
     row=table.add_row().cells;row[0].text=fmt(c['amount']);row[1].text=c['copy'];row[2].text='\n'.join(f'{p[0]} — {p[1]} — {fmt(p[2])}' for p in c['programs'])
+    if c.get('online_price') is not None:
+        row[0].add_paragraph('Цена онлайн: '+fmt(c['online_price']))
+para('Для номиналов, представленных в интернет-магазине, карточка показывает номинал, отдельную цену онлайн и процент скидки. Кнопка повторяет цену онлайн. Данные сверены с каталогом siam-shop.ru 05.12.2026. Программы подбираются по полному номиналу. Для 3 500 ₽ предусмотрено уточнение по телефону.')
 para('Под карточками: «В каждой карточке — отдельные программы на выбор, а не набор услуг. Примеры рассчитаны по прайсу с 10.12.2026. Стоимость на дату посещения может измениться. Цена покупки сертификата с учётом действующих предложений указана в магазине». Ссылка «Посмотреть другие номиналы» ведёт в раздел сертификатов на сумму.')
 para('Цены взяты из Prai_774_s_Klassik.pdf, введение с 10.12.2026. До этой даты не публиковать эти значения как уже действующие. Если запуск состоится раньше, подготовить текущую версию цен и заменить её 10 декабря. Подборка предложена для макета; подтверждённого рейтинга продаж нет, поэтому ярлыки «хит» и «самый популярный» не использовать.')
 sub('3.4. Как подарить сертификат')
