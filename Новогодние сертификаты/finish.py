@@ -14,8 +14,10 @@ def data_url(name):
  p=r/name
  mime={'.ttf':'font/ttf','.webp':'image/webp','.png':'image/png'}[p.suffix]
  return 'data:'+mime+';base64,'+base64.b64encode(p.read_bytes()).decode()
-css=re.sub(r"url\('([^']+)'\)",lambda m:"url('"+data_url(m.group(1))+"')",css)
-page=(r/'index.html').read_text(encoding='utf-8').replace('<link rel="stylesheet" href="styles.css">','<style>'+css+'</style>')
+css=re.sub(r"url\((['\"])(assets/[^'\"]+)\1\)",lambda m:"url('"+data_url(m.group(2))+"')",css)
+page=(r/'index.html').read_text(encoding='utf-8')
+page,style_links=re.subn(r'<link\s+rel="stylesheet"\s+href="styles\.css"\s*/?>',lambda _: '<style>\n'+css+'</style>',page)
+assert style_links==1
 page=re.sub(r'src="(assets/[^"]+)"',lambda m:'src="'+data_url(m.group(1))+'"',page)
 (r/'Макет — Новогодние сертификаты.html').write_text(page,encoding='utf-8')
 left=Image.open(r/'.qa/reference-1024.png');right=Image.open(r/'.qa/tablet-1024.png')
