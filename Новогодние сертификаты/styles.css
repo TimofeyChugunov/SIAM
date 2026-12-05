@@ -149,10 +149,3 @@ main>section>.wrap{position:relative}
  font-size:16px;
 }
 .online-price strong{font-size:25px;white-space:nowrap;line-height:1.15}
-.online-discount{
- padding:2px 8px;
- border-radius:999px;
- background:#e4ecdf;
- font-size:14px;
- font-weight:700;
-}

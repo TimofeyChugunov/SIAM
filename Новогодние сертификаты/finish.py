@@ -26,7 +26,7 @@ nominals=[3500,4000,5000,6000,7000,8000,9000,10000,15000,20000]
 assert [c['amount'] for c in content['cards']]==nominals
 assert sum(len(c['programs']) for c in content['cards'])==29
 assert all(p[2]<=c['amount'] for c in content['cards'] for p in c['programs'])
-checks=json.loads((r/'.qa/checks.json').read_text())
+checks=json.loads((r/'.qa/checks.json').read_text(encoding='utf-8'))
 assert all(v['scrollWidth']<=v['width'] and all(i['ok'] for i in v['images']) and v['descriptions']['allClosed'] and v['descriptions']['allToggle'] and v['descriptions']['count']==29 and v['keyboard'] and v['removed'] and v['nominals']==nominals for v in checks['viewports'])
 assert not checks['errors']
 assert len(checks['viewports'][0]['buyLinks'])==10
@@ -35,10 +35,10 @@ assert sum(e['event']=='gift_inquiry_click' for e in checks['viewports'][0]['buy
 assert checks['viewports'][0]['fontLoaded']
 expected_prices=[None if c.get('online_price') is None else {
  'amount':c['online_price'],
- 'discount':round((c['amount']-c['online_price'])*100/c['amount']),
+ 'label':'Цена при покупке онлайн',
  'buttonAmount':c['online_price'],
 } for c in content['cards']]
-assert all(v['onlinePrices']==expected_prices for v in checks['viewports'])
+assert all(v['onlinePrices']==expected_prices and v['discountBadgeCount']==0 for v in checks['viewports'])
 expected_images=[c['image'] for c in content['cards']]
 assert all([i['src'] for i in v['images'] if i['src'].startswith('assets/certificate-')]==expected_images for v in checks['viewports'])
 assert all(c['image_nominal'] in (None,c['amount']) for c in content['cards'])
@@ -59,7 +59,7 @@ text='''Новогодние сертификаты СИАМ — макет и �
 '''
 (r/'Прочитать.txt').write_text(text,encoding='utf-8-sig')
 files=['Макет — Новогодние сертификаты.html','ТЗ — Новогодние сертификаты СИАМ.docx','desktop.png','mobile.png','index.html','styles.css','content.json','Прочитать.txt','build.py']
-files += ['imagegen-note.txt', 'section-decor-prompt.txt', 'garland-snowflake-prompts.txt', 'design-qa.md']
+files += ['Доработка.txt', 'imagegen-note.txt', 'section-decor-prompt.txt', 'garland-snowflake-prompts.txt', 'design-qa.md']
 with zipfile.ZipFile(r/'СИАМ — Новогодний лендинг.zip','w',zipfile.ZIP_DEFLATED) as z:
  for name in files:z.write(r/name,name)
  for p in (r/'assets').iterdir():z.write(p,'assets/'+p.name)

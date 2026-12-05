@@ -31,11 +31,12 @@ for(const width of [1440,1024,768,390,360,320]){
  metrics.nominals=await evaluate(`[...document.querySelectorAll('.gift-card')].map(c=>Number(c.id.replace('gift-','')))`);
  metrics.onlinePrices=await evaluate(`Array.from(document.querySelectorAll('.gift-card'), card=>{
   const price=card.querySelector('.online-price strong');
-  const badge=card.querySelector('.online-discount');
+  const label=card.querySelector('.online-price span');
   const button=card.querySelector('.gift-body>.button');
   const readAmount=element=>Number(element.textContent.replace(/[^0-9]/g,''));
-  return price ? {amount:readAmount(price), discount:readAmount(badge), buttonAmount:readAmount(button)} : null;
+  return price ? {amount:readAmount(price), label:label.textContent, buttonAmount:readAmount(button)} : null;
  })`);
+ metrics.discountBadgeCount=await evaluate(`document.querySelectorAll('.online-discount').length`);
  metrics.descriptions=await evaluate(`(()=>{const ds=[...document.querySelectorAll('.program-details')];const allClosed=ds.every(d=>!d.open);const checks=ds.map(d=>{const s=d.querySelector('summary');s.click();const opens=d.open&&d.querySelector('.program-description').getBoundingClientRect().height>0;const fits=document.documentElement.scrollWidth<=innerWidth;const hasText=d.querySelector('.program-description p').textContent.length>40;const link=d.querySelector('a');const validLink=link.target==='_blank'&&link.rel.includes('noopener')&&link.href.startsWith('https://');s.click();return opens&&!d.open&&fits&&hasText&&validLink});return {count:ds.length,allClosed,allToggle:checks.every(Boolean)}})()`);
  await evaluate(`document.querySelector('#gift-5000 summary').focus()`);
  await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,text:'\r',unmodifiedText:'\r'});
